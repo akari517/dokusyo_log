@@ -27,12 +27,12 @@ src
     │   │    ├──  api
     │   
     │
-    ├── widgets
+    ├── widgets//画面の中のまとまった部品 例：本棚の表紙の一覧
     │   └── login-dialog
     │       ├── ui
     │       │    └── LoginDialog.tsx
     │       └── index.ts
-    ├── features
+    ├── features//ユーザーが「何かをする」機能　例：投稿をするとか
     │   ├──create-post
     │   └── delete-post
     │

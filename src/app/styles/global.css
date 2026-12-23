@@ -3,7 +3,7 @@
 
 /*カードのcss*/
 @utility card {
-  background-color: var(--color-paper);
+  background-color: var(--color-card);
   border-radius: 0.5rem;
   padding: --spacing(6);
   box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
