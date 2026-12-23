@@ -5,7 +5,6 @@ export function BookshelfPage() {
 
   return (
     <>
-      {/* ...（略）... */}
       <h1>Get started</h1>
       {/* ...（略）... */}
       <button
