@@ -1,9 +1,11 @@
 import { useState } from 'react'
 
 export function BookshelfPage() {
-  const [count, setCount] = useState(0)
-
   return (
-    <div></div>
-  )
+    
+    <div className="grid grid-cols-3 grid-rows-3 gap-4">
+      {/* ここに表紙を並べていく */}
+    </div>
+  );
 }
+
