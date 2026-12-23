@@ -1,0 +1,19 @@
+@theme {
+  --*: initial;
+
+  /* 色 */
+  --color-brand: #97ce7f;   /* ヘッダーの緑 */
+  --color-ink: #222222;     /* 文字色 */
+  --color-paper: #ffffff;   /* 背景 */
+
+  /* 余白（p-4 や m-2 などの基準） */
+  --spacing: 0.25rem;
+
+  /* 文字サイズ（text-sm などを使う場合） */
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+
+  /* フォント */
+  --font-sans: "Noto Sans JP", sans-serif;
+}

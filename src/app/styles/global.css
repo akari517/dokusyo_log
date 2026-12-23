@@ -1,4 +1,16 @@
+/* styles/global.css */
+/* 使いまわしたいパーツがある時に、定義する */
 
-@theme {
-  --color-brand: #3b82f6;
+/*カードのcss*/
+@utility card {
+  background-color: var(--color-paper);
+  border-radius: 0.5rem;
+  padding: --spacing(6);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
+
+/* styles/global.css */
+/*表示の使い方（使うかわからない）*/
+@utility content-auto {
+  content-visibility: auto;
 }
