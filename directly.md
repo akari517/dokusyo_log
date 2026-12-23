@@ -1,6 +1,8 @@
 src
 └──── app
     │    ├──routes
+    │    │      ├──index.tsx
+    │    │
     │    ├── store
     │    ├──  styles
     │    │      ├── index.css //全体の読み込み口
@@ -13,8 +15,18 @@ src
     │   ├── page-add
     │   │    ├──  ui
     │   │    ├──  api
+    │   │
+    │   ├── page-bookshelf
+    │   │    ├──  ui
+    │   │    │     └── BookshelfPage.tsx
+    │   │    ├──  api
+    │   │ 
+    │   ├── page-note-viewing
+    │   │    ├──  ui
+    │   │    │     └── NoteViewingPage.tsx
+    │   │    ├──  api
+    │   
     │
-    │ 
     ├── widgets
     │   └── login-dialog
     │       ├── ui
@@ -24,13 +36,27 @@ src
     │   ├──create-post
     │   └── delete-post
     │
-    ├── entities
-    │   └── post
-    │       ├── model
-    │       ├── api
-    │       ├── ui
-    │       └── index.ts
-    │ 
+    ├── entities//ビジネスドメインにおける「データモデル（名詞で表される対象）」と、それを表現する最小限のUIやロジックを置くらしい
+    │   ├── post
+    │   │    ├──  model
+    │   │    ├──  api
+    │   │    ├──  ui
+    │   │    ├──  index.ts
+    │   │
+    │   ├── book
+    │   │    ├──  model
+    │   │    │      ├── types.ts //bookの中にあるtypesだからbookの型ってわかるからBooktypesじゃなくていいらしい（確かに）
+    │   │    ├──  api
+    │   │    ├──  ui
+    │   │    ├──  index.ts
+    │   │ 
+    │   ├── note
+    │   │    ├──  model
+    │   │    │      ├── types.ts 
+    │   │    ├──  api
+    │   │    ├──  ui
+    │   │    ├──  index.ts
+    │    
     └── shared
         ├── api
         │    └── endpoints
