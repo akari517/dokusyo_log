@@ -6,6 +6,7 @@
   --color-ink: #222222;     /* 文字色 */
   --color-paper: #ffffff;   /* 背景 */
   --color-card: #eef7e8;    /* カードの背景（薄い緑） */
+  --color-appbar: #9ACA47; /*AppBar*/
 
   /* 余白（p-4 や m-2 などの基準） */
   --spacing: 0.25rem;

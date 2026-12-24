@@ -7,7 +7,7 @@ export const Router = () => {
   return (
         <Routes>
           <Route path="/" element={<BookshelfPage />} />
-          <Route path="/note" element={<NoteViewingPage />} />
+          <Route path="/books/:bookId" element={<NoteViewingPage />} />
         </Routes>
   );
 };

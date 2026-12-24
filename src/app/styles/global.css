@@ -8,6 +8,11 @@
   box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
 }
 
+/*Appbar*/
+@utility app-bar {
+  background-color: var(--color-appbar);
+}
+
 /* styles/global.css */
 /*表示の使い方（使うかわからない）*/
 @utility content-auto {
